@@ -1,6 +1,6 @@
 # Sistema de Cadastro de Usuários
 
-Projeto simples em Java para gerenciamento de usuários no terminal.
+Aplicação simples em Java que simula um sistema de gerenciamento de usuários através de um menu no terminal.
 
 ## Funcionalidades
 
@@ -11,9 +11,17 @@ Projeto simples em Java para gerenciamento de usuários no terminal.
 ## Tecnologias utilizadas
 
 - Java
+- Programação Orientada a Objetos (POO)
 - ArrayList
 - Scanner
+- Estruturas de controle (if, switch, loops)
 
 ## Objetivo
 
-Praticar lógica de programação e manipulação de listas em Java.
+Praticar conceitos fundamentais de programação em Java, como:
+
+- manipulação de listas
+- entrada de dados
+- estrutura de controle
+- organização de código com classes
+- lógica de programação
